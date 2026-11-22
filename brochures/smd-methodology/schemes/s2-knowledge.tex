@@ -1,0 +1,25 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+  % знаковая форма
+  \node[font=\Large] (form) at (5.2,5.2) {(A)(B)(C)};
+  \node[mmk label,anchor=west] at (6.9,5.2) {ЗНАКОВАЯ ФОРМА};
+  % содержание
+  \node[font=\Large] (cont) at (5.2,1.3) {\(X_{\Delta_1\ldots\Delta_k}\)};
+  \node[mmk label,anchor=west] at (6.9,1.3) {ОБЪЕКТНО-ОПЕРАЦИОНАЛЬНОЕ\\СОДЕРЖАНИЕ};
+  % отнесение и замещение
+  \draw[mmk arrow] (4.3,4.7) -- (4.3,1.8);
+  \node[mmk label,anchor=east] at (4.15,3.25) {отнесение};
+  \draw[mmk arrow] (6.1,1.8) -- (6.1,4.7);
+  \node[mmk label,anchor=west] at (6.25,3.25) {замещение};
+  % объект и сопоставление
+  \mmksituation{obj}{(1.3,1.3)}{1.0}{0.7}{0}
+  \node[mmk label] at (1.3,1.3) {объект};
+  \draw[mmk arrow] (2.35,1.3) -- (3.9,1.3);
+  \node[mmk label,anchor=south] at (3.15,1.5) {сопоставление};
+  % субъект
+  \pic at (1.4,3.3) {actor={мыслящий}};
+  \draw[mmk dashed,-{Stealth[length=4pt]}] (1.9,4.3) to[bend left=20] (3.9,5.2);
+  % рефлексия
+  \pic at (11.8,3.2) {ractor={логик}};
+  \draw[mmk dotted] (11.6,3.9) -- (9.9,5.1) (11.6,3.4) -- (10.6,1.75);
+  \node[mmk caption,anchor=north] at (6.0,0.0) {СТРУКТУРА ПРОСТЕЙШЕГО ЗНАНИЯ};
+\end{tikzpicture}

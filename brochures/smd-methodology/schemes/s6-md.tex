@@ -1,0 +1,38 @@
+% Базовая схема структуры коллективной мыследеятельности (альбом, с. 23; музей № 14)
+% Два коллектива (позиции 1.x и 2.x) внизу, тексты М-К посередине, схемы и формулы
+% мышления наверху. «*» — рефлектирующие позиции; пунктир — связи понимания и рефлексии.
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \mmkbelts{12}{7.5}
+  \draw[mmk] (6.25,0) -- (6.25,7.5);
+  % пояс МД: две ситуации
+  \mmksituation{s1}{(3.3,1.25)}{2.3}{1.0}{0}
+  \mmksituation{s2}{(9.2,1.25)}{2.3}{1.0}{0}
+  \foreach \x/\l in {1.9/1.1,2.9/1.2,3.9/1.3,4.6/1.4}{\pic[scale=0.9] at (\x,0.75) {man};
+     \node[mmk label,anchor=west] at (\x+0.14,0.95) {\l};}
+  \foreach \x/\l in {7.8/2.1,8.8/2.2,9.8/2.3,10.6/2.4}{\pic[scale=0.9] at (\x,0.75) {man};
+     \node[mmk label,anchor=west] at (\x+0.14,0.95) {\l};}
+  \draw[mmk thin,{Stealth[length=3pt]}-{Stealth[length=3pt]}] (2.0,1.55) -- (4.4,1.3);
+  \draw[mmk thin,{Stealth[length=3pt]}-{Stealth[length=3pt]}] (7.9,1.3) -- (10.5,1.55);
+  % пояс М-К: тексты
+  \foreach \x/\l in {2.4/3.1,3.4/3.2}{\pic[scale=0.9] at (\x,3.0) {man};
+     \node[mmk label,anchor=west] at (\x+0.14,3.2) {\l};}
+  \foreach \x/\l in {9.0/4.1,10.0/4.2}{\pic[scale=0.9] at (\x,3.0) {man};
+     \node[mmk label,anchor=west] at (\x+0.14,3.2) {\l};}
+  \mmktext{(4.0,3.75)}{(6.0,3.75)}
+  \mmktext{(6.5,3.75)}{(8.6,3.75)}
+  \node[mmk label] at (6.25,4.45) {ТЕКСТЫ М-К};
+  % пояс М: схемы и формулы
+  \draw[mmk] (2.3,5.5) rectangle (5.2,7.0);
+  \draw[mmk thin] (2.6,6.4) rectangle (3.2,6.8) (3.4,6.3) circle (0.2) (3.9,6.1) -- (4.2,6.7) -- (4.5,6.1) -- cycle;
+  \draw[mmk thin] (2.7,5.7) rectangle (3.5,6.05) (4.0,5.85) circle (0.18);
+  \draw[mmk] (7.3,5.5) rectangle (10.2,7.0);
+  \node[font=\small] at (8.75,6.25) {\(f(x,y,z)=0\)};
+  % рефлексирующие позиции и связи
+  \pic[scale=0.9] at (1.3,5.4) {man=filled}; \pic at (1.15,6.3) {refl};
+  \node[mmk label] at (1.65,5.35) {5.5};
+  \pic[scale=0.9] at (11.1,5.4) {man=filled}; \pic at (10.95,6.3) {refl};
+  \node[mmk label] at (11.45,5.35) {6.6};
+  \draw[mmk dotted] (1.3,5.4) .. controls (1.0,4.0) .. (2.4,3.7) .. controls (1.5,2.6) .. (1.9,1.4);
+  \draw[mmk dotted] (11.1,5.4) .. controls (11.5,4.0) .. (10.0,3.7) .. controls (11.0,2.6) .. (10.6,1.4);
+  \node[mmk caption,anchor=north] at (6,-0.3) {БАЗОВАЯ СХЕМА СТРУКТУРЫ КОЛЛЕКТИВНОЙ МЫСЛЕДЕЯТЕЛЬНОСТИ};
+\end{tikzpicture}

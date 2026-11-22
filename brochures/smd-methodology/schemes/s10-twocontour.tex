@@ -1,0 +1,26 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+  % внешний контур
+  \draw[mmk] (5.6,3.4) ellipse (5.4 and 3.1);
+  \node[mmk label] at (5.6,6.0) {ВНЕШНИЙ КОНТУР: ДЛЯ НЕПОСВЯЩЁННЫХ};
+  \node[mmk label] at (5.6,5.55) {разум $\cdot$ польза $\cdot$ процедура $\cdot$ бесконфликтность};
+  % население
+  \foreach \p in {(1.4,2.9),(2.2,1.7),(4.0,4.65),(1.5,4.0),(2.7,4.5),(8.6,1.0),(3.4,0.65)}{
+    \pic[scale=0.75] at \p {man};}
+  % внутренний контур
+  \fill[pattern=north east lines,pattern color=black!40] (5.3,2.75) ellipse (2.5 and 1.55);
+  \draw[mmk thick] (5.3,2.75) ellipse (2.5 and 1.55);
+  \node[mmk label,fill=white,inner sep=1.5pt] at (5.3,3.5) {ВНУТРЕННИЙ КОНТУР:\\ДЛЯ СВОИХ — МАГИЯ};
+  \pic[scale=0.85] at (5.3,1.95) {man};
+  \node[mmk label,fill=white,inner sep=1.5pt] at (5.3,1.7) {гадалка};
+  % оператор на границе контуров
+  \pic at (8.9,4.3) {ractor={оператор}};
+  \mmktext{(9.5,4.95)}{(11.5,5.45)}
+  \node[mmk label,anchor=south] at (10.9,5.55) {рассказ о разуме};
+  \draw[mmk dotted,-{Stealth[length=4pt]}] (8.75,4.35) to[bend right=25] (7.3,3.55);
+  \node[mmk label,anchor=west] at (9.35,3.65) {решение — лично};
+  % насилие снаружи
+  \pic at (12.9,1.3) {actor={с оружием}};
+  \draw[mmk thick,-{Stealth[length=6pt]}] (12.6,1.7) -- (7.75,2.45);
+  \node[mmk label,anchor=north] at (10.2,1.85) {насилие: то, что реально};
+  \node[mmk caption,anchor=north] at (5.6,-0.1) {ДВУХКОНТУРНАЯ СИСТЕМА};
+\end{tikzpicture}

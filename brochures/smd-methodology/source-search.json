@@ -1,0 +1,19 @@
+{
+  "archive_count": 808,
+  "tex_files_checked": 1489,
+  "needles": [
+    "мыслитъ",
+    "мыслит мышление. методология"
+  ],
+  "matches": [],
+  "errors": [
+    {
+      "path": "C:\\Users\\Alexander\\Downloads\\CV_1-6_chast2_razdely_3-6\\CV_razdely_1-6\\4-1_vvedenie_pytorch\\code\\out\\our_model.tar",
+      "error": "file could not be opened successfully:\n- method gz: ReadError('not a gzip file')\n- method bz2: ReadError('not a bzip2 file')\n- method xz: ReadError('not an lzma file')\n- method zst: ReadError('not a zstd file')\n- method tar: ReadError('invalid header')"
+    },
+    {
+      "path": "C:\\Users\\Alexander\\Downloads\\food08.zip",
+      "error": "File is not a zip file"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Generated builds and review images
+**/build/
+/brochures/output/
+/brochures/build-summary.json
+/brochures/verification.json
+/brochures/symbol/audit/retrieval.json
+__pycache__/
+*.py[cod]
+.venv/
+.repo-check/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+desktop.ini
+# Local delivery archives, screenshots and early recovery experiments
+/*.zip
+/Screenshot*.png
+/symbol/
+# Local editor settings
+.idea/
+.vscode/

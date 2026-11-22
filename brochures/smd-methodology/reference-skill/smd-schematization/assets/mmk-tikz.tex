@@ -1,0 +1,172 @@
+% =============================================================================
+%  mmk-tikz.tex — графический язык Московского методологического кружка (ММК)
+%  для TikZ/XeLaTeX. Подключать после \usepackage{tikz}: \input{mmk-tikz.tex}
+%
+%  Знаки собраны по альбому «Базовые схемы и представления для методологической
+%  работы» (А. П. Зинченко, 1980-е). Это реконструкция начертаний, а не канон:
+%  см. references/graphic-language.md.
+% =============================================================================
+\usetikzlibrary{decorations.pathmorphing,decorations.pathreplacing,
+  decorations.markings,arrows.meta,shapes.geometric,calc,positioning,
+  patterns,fit,backgrounds}
+
+% ---- Рукописность ------------------------------------------------------------
+% Штрих чуть «дрожит», как у фломастера на ватмане. \mmkclean отключает дрожь.
+\tikzset{
+  mmk hand/.style={decorate,decoration={random steps,segment length=3.2pt,
+     amplitude=0.28pt},line join=round,line cap=round},
+  mmk/.style={line width=0.75pt,draw=black,mmk hand},
+  mmk thin/.style={line width=0.5pt,draw=black,mmk hand},
+  mmk thick/.style={line width=1.4pt,draw=black,mmk hand},
+  % мелкие знаки (человечек, табло) рисуются без «дрожи»: декорация на коротком
+  % пути даёт ошибку Dimension too large
+  mmk small/.style={line width=0.75pt,draw=black,line join=round,line cap=round},
+  mmk dashed/.style={line width=0.75pt,draw=black,dash pattern=on 4pt off 2.5pt},
+  mmk dotted/.style={line width=0.9pt,draw=black,dash pattern=on 0.8pt off 2pt,
+     line cap=round},
+  mmk arrow/.style={mmk,-{Stealth[length=5pt,width=4pt]}},
+  mmk double/.style={line width=0.6pt,double distance=1.6pt,draw=black,
+     -{Stealth[length=6pt,width=6pt,open]}},
+  % подписи: машинописные, как в альбоме
+  mmk label/.style={font=\mmkfont\scriptsize,align=center,inner sep=1pt},
+  mmk caption/.style={font=\mmkfont\small,align=center},  % текст подписи пишите заглавными
+  mmk box/.style={mmk,rectangle,minimum height=0.55cm,inner sep=3pt,
+     font=\mmkfont\scriptsize,align=center},
+  mmk oval/.style={mmk,ellipse,inner sep=4pt,font=\mmkfont\scriptsize,align=center},
+  mmk norm/.style={mmk box,double,double distance=1pt},
+}
+\providecommand{\mmkfont}{\ttfamily}
+\newcommand{\mmkclean}{\tikzset{mmk hand/.style={line join=round,line cap=round}}}
+
+% ---- Человечек: носитель позиции ------------------------------------------------
+%  \pic[scale=..] at (x,y) {man};          контурный
+%  \pic at (x,y) {man=filled};             зачернённый (носитель рефлексии, Г.П. 1983)
+\tikzset{
+  pics/man/.style={code={
+    \def\mmkfill{#1}
+    \ifx\mmkfill\mmkfilledword
+      \fill[black] (0,0.62) circle (0.085);
+    \else
+      \draw[mmk small,line width=0.5pt] (0,0.62) circle (0.085);
+    \fi
+    \draw[mmk small] (0,0.535) -- (0,0.24);            % туловище
+    \draw[mmk small] (-0.13,0.43) -- (0,0.49) -- (0.13,0.43); % руки
+    \draw[mmk small] (-0.1,0) -- (0,0.24) -- (0.1,0);  % ноги
+    \coordinate (-head) at (0,0.62);
+    \coordinate (-top) at (0,0.72);
+    \coordinate (-foot) at (0,0);
+  }},
+  pics/man/.default=open,
+}
+\def\mmkfilledword{filled}
+
+% ---- Табло сознания: «флажок»-параллелограмм над головой -----------------------
+%  \pic at (x,y) {board};  ставится рядом с человечком: (x,y) — точка у головы
+\tikzset{
+  pics/board/.style={code={
+    \draw[mmk small,line width=0.5pt] (0,0) -- (0.12,0.22);                    % древко
+    \draw[mmk small] (0.12,0.22) -- (0.42,0.3) -- (0.36,0.52) -- (0.06,0.44) -- cycle;
+    \coordinate (-c) at (0.24,0.37);
+  }},
+}
+
+% ---- Звёздочка: рефлексивная позиция (выход из деятельности) -------------------
+\tikzset{
+  pics/refl/.style={code={
+    \foreach \a in {0,60,120}{\draw[line width=0.7pt] (\a:0.08) -- (\a+180:0.08);}
+  }},
+}
+
+% ---- Человечек с табло и, по желанию, звёздочкой --------------------------------
+%  \pic at (x,y) {actor={метка}};   \pic at (x,y) {ractor={метка}} — с «*»
+\tikzset{
+  pics/actor/.style={code={
+    \pic {man};
+    \pic at (0.07,0.6) {board};
+    \node[mmk label,anchor=north] at (0,-0.04) {#1};
+  }},
+  pics/ractor/.style={code={
+    \pic {man};
+    \pic at (0.07,0.6) {board};
+    \pic at (-0.22,0.78) {refl};
+    \node[mmk label,anchor=north] at (0,-0.04) {#1};
+  }},
+}
+
+% ---- Текст коммуникации: ленточная стрелка-«ферма» -------------------------------
+%  \mmktext{(x1,y1)}{(x2,y2)}  — полоса с зигзагом и наконечником
+\newcommand{\mmktext}[2]{%
+ \begin{scope}
+ \coordinate (mt@a) at #1; \coordinate (mt@b) at #2;
+ \pgfpointdiff{\pgfpointanchor{mt@a}{center}}{\pgfpointanchor{mt@b}{center}}%
+ \pgfgetlastxy{\mtdx}{\mtdy}%
+ \pgfmathsetmacro{\mtang}{atan2(\mtdy,\mtdx)}%
+ \pgfmathsetmacro{\mtlen}{veclen(\mtdx,\mtdy)/28.45274}%
+ \pgfmathsetmacro{\mtbody}{\mtlen-0.32}%
+ \pgfmathtruncatemacro{\mtn}{floor(\mtbody/0.18)}%
+ \begin{scope}[shift={(mt@a)},rotate=\mtang]
+   \draw[mmk] (0,0.09) -- (\mtbody,0.09) (0,-0.09) -- (\mtbody,-0.09);
+   \draw[mmk] (\mtbody,0.2) -- (\mtlen,0) -- (\mtbody,-0.2) -- cycle;
+   \foreach \k in {1,...,\mtn}{%
+     \pgfmathsetmacro{\mtya}{ifthenelse(mod(\k,2)==1,-0.09,0.09)}%
+     \draw[mmk thin] ({(\k-1)*0.18},\mtya) -- ({\k*0.18},-\mtya);}
+ \end{scope}
+ \end{scope}}
+
+% ---- Развилка шага развития: прошлое «Е» / будущее «И» ----------------------------
+%  \mmkfork{(x,y)}{h}{w} — ствол высотой h, ветви шириной w.
+%  Левая ветвь сплошная (сложившееся, естественное), правая пунктирная
+%  (проектируемое, искусственное). Над развилкой ставятся оргпроекты.
+\newcommand{\mmkfork}[3]{%
+  \draw[mmk] #1 -- ++(0,#2) coordinate (fork@top);
+  \draw[mmk] (fork@top) -- ++(-#3,0.55*#3);
+  \draw[mmk dashed] (fork@top) -- ++(#3,0.55*#3);
+  \draw[mmk dashed] ($#1+(0.09,0)$) -- ($(fork@top)+(0.09,-0.05)$);
+}
+
+% ---- Ситуация: овал с позициями ------------------------------------------------------
+%  \mmksituation{имя}{(центр)}{полуось x}{полуось y}{пунктир? 0/1}
+\newcommand{\mmksituation}[5]{%
+  \ifnum#5=1
+    \draw[mmk dashed] #2 ellipse (#3 and #4);
+  \else
+    \draw[mmk] #2 ellipse (#3 and #4);
+  \fi
+  \coordinate (#1) at #2;
+  \coordinate (#1-n) at ($#2+(0,#4)$);
+  \coordinate (#1-s) at ($#2+(0,-#4)$);
+  \coordinate (#1-e) at ($#2+(#3,0)$);
+  \coordinate (#1-w) at ($#2+(-#3,0)$);
+}
+
+% ---- Знание: таблица-решётка ----------------------------------------------------------
+%  \mmkknowledge{(x,y)}{w}{h}{cols}{rows}{подпись}
+\newcommand{\mmkknowledge}[6]{%
+  \draw[mmk] #1 rectangle ++(#2,#3);
+  \foreach \i in {1,...,\numexpr#4-1\relax}{
+    \draw[mmk thin] ($#1+(\i*#2/#4,0)$) -- ++(0,#3);}
+  \foreach \j in {1,...,\numexpr#5-1\relax}{
+    \draw[mmk thin] ($#1+(0,\j*#3/#5)$) -- ++(#2,0);}
+  \node[mmk label] at ($#1+(#2/2,#3/2)$) {#6};
+}
+
+% ---- Пятиугольник-«домик»: цели, задачи, проблемы (как на схеме акта МД) ----------
+\tikzset{
+  mmk house/.style={mmk,regular polygon,regular polygon sides=5,
+    minimum size=1.05cm,inner sep=0pt,font=\mmkfont\tiny,align=center,text width=0.75cm},
+}
+
+% ---- Операции Δ1…Δk -------------------------------------------------------------------
+\newcommand{\mmkops}{\(\Delta_1\ldots\Delta_k\)}
+
+% ---- Пояса схемы мыследеятельности ----------------------------------------------------
+%  \mmkbelts{w}{h} — рамка с тремя поясами снизу вверх: МД, М-К, М
+\newcommand{\mmkbelts}[2]{%
+  \draw[mmk] (0,0) rectangle (#1,#2);
+  \draw[mmk dashed] (0.5,#2/3) -- (#1,#2/3);
+  \draw[mmk dashed] (0.5,2*#2/3) -- (#1,2*#2/3);
+  \draw[mmk] (0.5,0) -- (0.5,#2);
+  \node[mmk label,rotate=90] at (0.25,#2/6) {МЫСЛЕДЕЙСТВОВАНИЕ};
+  \node[mmk label,rotate=90] at (0.25,#2/2) {МЫСЛЬ-КОММУН.};
+  \node[mmk label,rotate=90] at (0.25,5*#2/6) {МЫШЛЕНИЕ};
+}

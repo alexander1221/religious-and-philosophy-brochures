@@ -1,0 +1,24 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+  % натура и модель
+  \draw[mmk] (2.0,1.6) circle (0.95); \node[font=\Large] at (2.0,1.6) {N};
+  \node[mmk label,anchor=north] at (2.0,0.5) {НАТУРА\\(территория)};
+  \draw[mmk] (6.6,3.4) circle (0.85); \node[font=\Large] at (6.6,3.4) {M};
+  \node[mmk label,anchor=north] at (6.6,2.45) {МОДЕЛЬ\\(карта, схема)};
+  \node[font=\large] (prop) at (8.6,5.2) {(A)(B)};
+  \node[mmk label,anchor=west] at (9.3,5.2) {свойства\\и признаки};
+  \draw[mmk arrow] (7.2,4.0) -- (8.3,4.9);
+  \draw[mmk arrow] (8.0,5.25) -- (2.0,5.25) -- (2.0,2.6);
+  \node[mmk label,anchor=south] at (5.0,5.3) {перенос свойств на натуру};
+  % работающий по карте
+  \pic at (4.3,0.6) {actor={деятель}};
+  \draw[mmk arrow] (4.7,1.4) -- (5.85,3.0);
+  % онтологизация без рефлексии: модель вместо натуры
+  \draw[mmk dashed,-{Stealth[length=5pt]}] (5.75,3.0) to[bend left=25] (2.95,1.9);
+  \node[mmk label,anchor=north] at (3.8,2.7) {онтологизация};
+  % рефлексия
+  \pic at (10.2,1.5) {ractor={рефлексия}};
+  \draw[mmk dotted] (10.0,2.2) -- (7.4,3.2);
+  \draw[mmk dotted] (10.0,1.9) .. controls (7.0,0.2) .. (3.0,1.3);
+  \node[mmk label,anchor=west] at (8.0,0.4) {«это схема, а не мир»};
+  \node[mmk caption,anchor=north] at (5.5,-0.5) {МОДЕЛЬ, НАТУРА И ОНТОЛОГИЗАЦИЯ};
+\end{tikzpicture}

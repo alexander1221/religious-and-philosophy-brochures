@@ -1,0 +1,36 @@
+% Воспроизводство деятельности через трансляцию культуры с исследованием и
+% прожектированием (альбом, с. 9–10; музей № 5). Слева — ситуации в среде,
+% в центре — колонки культуры (эталоны, образцы, нормы), справа — исследователь,
+% прожектёр, реализатор. Уберите правую колонку — получится вариант «без прожектирования».
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \node[mmk label] at (1.75,8.1) {ПРОСТРАНСТВО СОЦИАЛЬНО-\\ПРОИЗВОДСТВЕННЫХ СИТУАЦИЙ};
+  \node[mmk label] at (5.6,8.1) {ПРОСТРАНСТВО КУЛЬТУРЫ};
+  \node[mmk label] at (9.9,8.1) {ПРОСТРАНСТВО ИССЛЕДОВАНИЙ\\И ПРОЖЕКТИРОВАНИЯ};
+  \draw[mmk dashed] (3.6,0.2) -- (3.6,8.4);
+  \draw[mmk dashed] (7.7,0.2) -- (7.7,8.4);
+  \foreach \y in {6.4,3.9,1.4}{
+    \mmksituation{s\y}{(2.1,\y)}{1.2}{0.75}{0}
+    \pic[scale=0.7] at (1.5,\y-0.3) {man}; \pic[scale=0.7] at (2.6,\y-0.1) {man};
+    \pic[scale=0.7] at (2.0,\y-0.55) {man};
+    \draw[mmk thin] (0.6,\y+0.7) .. controls (0.3,\y) .. (0.6,\y-0.7);
+    \node[mmk label] at (0.15,\y) {среда};
+  }
+  \foreach \x/\t in {4.4/эталоны,5.6/образцы,6.8/нормы}{
+    \foreach \y in {7.2,4.7,2.2}{\node[mmk box,minimum width=1.05cm] (b\x\y) at (\x,\y) {\t};}
+    \draw[mmk double] (\x,6.85) -- (\x,5.05);
+    \draw[mmk double] (\x,4.35) -- (\x,2.55);
+    \draw[mmk double] (\x,1.85) -- (\x,0.4);
+  }
+  \foreach \y in {7.2,4.7,2.2}{\draw[mmk arrow] (4.0,\y-0.2) -- (3.25,\y-0.65);}
+  \node[mmk label,anchor=east] at (3.5,5.55) {реализация};
+  % правая колонка
+  \pic at (9.0,6.6) {actor={исследователь}};
+  \node[mmk box] (kn) at (8.6,5.6) {ЗНАНИЯ};
+  \pic at (10.2,4.6) {actor={прожектёр}};
+  \node[mmk box] (pr) at (8.8,3.6) {ПРОЖЕКТЫ};
+  \pic at (10.4,1.6) {actor={реализатор}};
+  \draw[mmk thick,-{Stealth[length=6pt]}] (kn.east) -| (10.0,5.2);
+  \draw[mmk thick,-{Stealth[length=6pt]}] (pr.south) |- (7.3,2.2);
+  \draw[mmk thin,dashed,-{Stealth[length=4pt]}] (9.2,7.4) to[bend right=15] (3.3,6.9);
+  \node[mmk caption,anchor=north] at (5.5,-0.1) {ВОСПРОИЗВОДСТВО ДЕЯТЕЛЬНОСТИ ЧЕРЕЗ ТРАНСЛЯЦИЮ КУЛЬТУРЫ};
+\end{tikzpicture}

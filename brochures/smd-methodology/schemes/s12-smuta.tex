@@ -1,0 +1,31 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \draw[mmk] (5.1,7.6) rectangle (9.3,8.5);
+  \draw[mmk thin] (5.1,8.05) -- (9.3,8.05);
+  \node[mmk label] at (7.2,8.28) {аналитический язык: схема};
+  \node[mmk label] at (7.2,7.82) {символический язык: значение};
+  \mmkfork{(7.2,0.2)}{3.4}{4.8}
+  % настоящее: форма оторвана от сути
+  \draw[mmk] (0.7,3.0) rectangle (4.8,3.85);
+  \node[mmk label] at (2.75,3.42) {ФОРМА: операционная система\\(1917, 1991, политтехнологии)};
+  \foreach \x in {1.5,2.75,4.0}{\pic[scale=0.6] at (\x,3.9) {man};}
+  \draw[mmk thick,decorate,decoration={zigzag,segment length=6pt,amplitude=2pt}] (0.8,2.6) -- (4.7,2.6);
+  \node[mmk label,anchor=east] at (0.7,2.6) {разрыв};
+  \mmksituation{ess}{(2.75,1.3)}{2.0}{0.95}{0}
+  \foreach \p in {(1.7,0.95),(2.4,1.15),(3.1,0.9),(3.8,1.1),(2.75,1.6)}{\pic[scale=0.65] at \p {man};}
+  \node[mmk label,anchor=north] at (2.75,0.25) {СУТЬ: ИСТОРИЧЕСКАЯ РОССИЯ};
+  % будущее
+  \mmksituation{join}{(9.7,2.2)}{1.4}{0.9}{1}
+  \draw[mmk] (8.9,2.3) rectangle (10.5,2.8);
+  \node[mmk label] at (9.7,2.55) {форма};
+  \node[mmk label] at (9.7,1.8) {суть};
+  \node[mmk label,anchor=north] at (9.7,1.2) {соединение (метанойя)};
+  \mmksituation{fall}{(12.6,1.0)}{0.9}{0.6}{1}
+  \draw[mmk thin] (12.1,1.15) -- (13.1,0.85) (12.1,0.85) -- (13.1,1.15);
+  \node[mmk label,anchor=north] at (12.6,0.3) {гибель формы};
+  % пара князь и святитель
+  \pic at (11.4,3.7) {actor={князь}};
+  \pic at (12.5,3.7) {ractor={святитель}};
+  \draw[mmk arrow] (11.6,3.35) to[bend right=10] (10.95,2.75);
+  \node[mmk label] at (6.95,0.0) {«Е»}; \node[mmk label] at (7.55,0.0) {«И»};
+  \node[mmk caption,anchor=north] at (7.0,-0.5) {СМУТА: РАЗРЫВ ФОРМЫ И СУТИ};
+\end{tikzpicture}

@@ -1,0 +1,36 @@
+% Схема акта мыследействования (по альбому, с. 12; музей ММК № 7)
+% Верх-лево — субъектная часть (индивид, табло, способности, цели/задачи/проблемы),
+% низ-право — объектная (исходный материал → продукт). Подставьте свои подписи.
+\begin{tikzpicture}[x=1cm,y=1cm]
+  % рамка нормативной базы
+  \draw[mmk] (0,0) rectangle (11,7);
+  \draw[mmk] (0,0.6) -- (11,0.6);
+  \node[mmk label] at (5.5,0.3) {НОРМАТИВНАЯ БАЗА МЫСЛЕДЕЙСТВОВАНИЯ};
+  % объектная полоса: материал -> продукт
+  \draw[mmk] (0,5.2) .. controls (3,5.9) and (8,4.6) .. (11,5.5);
+  \node[mmk label,anchor=west] at (0.2,6.4) {ИСХОДНЫЙ МАТЕРИАЛ};
+  \node[mmk label,anchor=east] at (10.8,6.4) {ПРОДУКТ};
+  \draw[mmk thick,-{Stealth[length=6pt]}] (3,6.1) .. controls (5,6.7) .. (8,6.2);
+  \node[mmk label] at (5.5,6.85) {ПРЕОБРАЗОВАНИЕ};
+  % субъект
+  \pic[scale=1.6] at (2.2,1.4) {man};
+  \pic[scale=1.6] at (2.32,2.36) {board};
+  \node[mmk label,anchor=north] at (2.9,2.0) {табло\\сознания};
+  \draw[mmk arrow] (3.4,2.0) -- (4.6,4.9);
+  \node[mmk label,anchor=west,rotate=67] at (3.55,2.6) {ВОЗДЕЙСТВИЕ};
+  % способности
+  \node[mmk box,minimum width=2cm] (val) at (0.95,4.6) {ценности};
+  \node[mmk box,minimum width=2cm,below=0pt of val] (cap) {способности};
+  \node[mmk box,minimum width=2cm,below=0pt of cap] {внутренние\\средства};
+  % цели / задачи / проблемы
+  \node[mmk house] at (4.6,1.5) {задачи};
+  \node[mmk house] at (5.8,1.5) {проблемы};
+  \node[mmk house] at (7.0,1.5) {цели};
+  % знания, средства, операции
+  \mmkknowledge{(4.4,2.7)}{2.4}{0.9}{4}{2}{ЗНАНИЯ}
+  \node[mmk oval,minimum width=2.6cm] at (8.6,3.2) {орудия, машины,\\инструменты};
+  \draw[mmk] (7.6,4.0) rectangle (10.6,4.7);
+  \draw[mmk] (7.6,4.35) -- (10.6,4.35);
+  \node[mmk label] at (9.1,4.53) {действия \(g_1\ldots g_k\)};
+  \node[mmk label] at (9.1,4.18) {операции \mmkops};
+\end{tikzpicture}

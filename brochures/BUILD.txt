@@ -1,0 +1,51 @@
+Сборка проектов
+
+Из корня рабочей папки «Методички»:
+  python -X utf8 scripts\build_brochures.py
+
+Один проект:
+  python -X utf8 scripts\build_brochures.py symbol
+
+Имена: orthodoxy, islamic-quotes, symbol, smd-methodology.
+Скрипт создаёт build/, запускает XeLaTeX с отключённым shell-escape,
+повторяет проходы до стабилизации AUX/TOC/OUT и копирует успешные PDF
+в brochures/output/. Ошибка сборки завершает команду ненулевым кодом.
+Не выдавайте частичный PDF после неудачной сборки за готовый:
+актуальный статус находится в build/build-report.json.
+
+Без Python, из папки выбранного проекта:
+  xelatex -interaction=nonstopmode -halt-on-error -file-line-error -no-shell-escape -output-directory=build main.tex
+Папку build создать заранее. Повторять до стабилизации оглавления и ссылок.
+
+Проверки из корня:
+  python -X utf8 scripts\verify_brochures.py
+  python -X utf8 scripts\preview_brochures.py
+Первый скрипт проверяет сборки, глифы, переполнения и сохранность текста;
+второй создаёт изображения страниц и обзорные contact-*.png.
+Изображения требуют отдельного визуального просмотра.
+
+Увеличенные фрагменты всех буквиц «Символа веры»:
+  python -X utf8 scripts\preview_symbol_initials.py after
+Скрипт требует Pillow и создаёт build/initials-after/ с отчётом и контактными
+листами. Проверка зазоров по пикселям дополняет визуальный просмотр.
+
+Среда проверенной сборки: Windows, TeX Live 2025, XeLaTeX.
+Нужны xelatex, kpsewhich, pdfinfo, pdftotext, pdftohtml, pdftoppm.
+Пакеты: fontspec, polyglossia, microtype, geometry, titlesec, fancyhdr,
+pgfornament, lettrine, enumitem, hyperref, tocloft, tabularx, booktabs,
+ragged2e; найденные проекты используют также tcolorbox и TikZ.
+Шрифты: EB Garamond, Linux Libertine, PT Serif, GFS Artemisia,
+FreeSerif/FreeSans/FreeMono, DejaVu Sans Mono, Amiri и Amiri Quran.
+Они доступны в проверенной установке.
+
+Скрипты обычной сборки и проверки используют стандартную библиотеку Python.
+Для preview_brochures.py нужен Pillow, для повторной реконструкции — fontTools.
+
+Редактируйте main.tex у найденных проектов или chapters/*.tex у реконструкций.
+Параметры реконструкций находятся в preamble.tex.
+
+ОСТОРОЖНО: команда ниже заменяет главы двух реконструкций, включая ручные
+исправления. Выполнять только после сохранения своей копии:
+  python -X utf8 scripts\recover_brochures.py --overwrite
+Без --overwrite существующие рабочие проекты не заменяются.
+Для обычной правки и сборки повторная реконструкция не нужна.

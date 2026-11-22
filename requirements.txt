@@ -1,0 +1,5 @@
+# Build and text verification use Python's standard library.
+# Raster previews and drop-cap review:
+Pillow==13.0.0
+# Historical PDF reconstruction tools:
+fonttools==4.68.0

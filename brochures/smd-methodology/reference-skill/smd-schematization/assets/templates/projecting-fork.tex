@@ -1,0 +1,24 @@
+% Базовая схема прожектирования / шага развития (альбом, с. 35; музей № 23).
+% Развилка делит сложившуюся ситуацию (слева, сплошной контур, «Е») и проектируемую
+% (справа, пунктир, «И»). Наверху — рамки: методология, наука, техника, методика.
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \draw[mmk] (4.3,7.0) rectangle (7.4,8.6);
+  \foreach \i/\t in {0/методология,1/наука,2/техника,3/методика}{
+     \draw[mmk thin] (4.3,8.6-\i*0.4) -- (7.4,8.6-\i*0.4);
+     \node[mmk label,anchor=west] at (4.4,8.4-\i*0.4) {\t};}
+  \mmkfork{(5.9,0.2)}{3.0}{4.6}
+  \mmksituation{past}{(2.6,2.2)}{2.0}{1.5}{0}
+  \mmksituation{fut}{(9.2,2.2)}{2.0}{1.5}{1}
+  \node[mmk oval] (op1) at (3.8,5.3) {ОП};
+  \node[mmk oval] (op2) at (8.0,5.6) {ОП-2};
+  \pic at (4.5,4.7) {man};
+  \pic at (8.7,5.6) {man};
+  \draw[mmk arrow] (2.9,3.1) to[bend left=20] (op1);
+  \draw[mmk arrow] (op2) to[bend left=20] (9.0,3.75);
+  \node[mmk label,anchor=east] at (2.4,4.9) {оргпроект,\\определяющий\\выделенный аспект};
+  \node[mmk label,anchor=east] at (0.5,2.6) {выделение\\аспекта\\оптимизации};
+  \node[mmk label,anchor=west] at (9.2,5.6) {разработка ОП-2};
+  \node[mmk label,anchor=west] at (11.3,2.4) {анализ условий\\и ограничений\\на реализацию};
+  \node[mmk label] at (5.6,0.0) {«Е»}; \node[mmk label] at (6.25,0.0) {«И»};
+  \node[mmk caption,anchor=north] at (5.9,-0.4) {БАЗОВАЯ СХЕМА ПРОЖЕКТИРОВАНИЯ};
+\end{tikzpicture}
