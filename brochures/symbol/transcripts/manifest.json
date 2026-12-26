@@ -2,7 +2,7 @@
   "transcripts": [
     {
       "meeting": 0,
-      "file": "00 - Причины отсутствия мира ｜ Философ П. Щелин и протоиерей А. Ткачев.txt",
+      "file": "00 - Причины отсутствия мира.txt",
       "original_transcript": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\output\\Причины отсутствия мира ｜ Философ П. Щелин и протоиерей А. Ткачев.txt",
       "original_audio": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\creed\\Причины отсутствия мира ｜ Философ П. Щелин и протоиерей А. Ткачев.mp3",
       "sha256": "9c0007916a26d0f28ed768291ea789a4533a032c482078c42982ff8e3c0d0051",
@@ -10,7 +10,7 @@
     },
     {
       "meeting": 1,
-      "file": "01 - Вера — фундамент знания. Кто такой Бог Отец？ Символ веры — Беседа №1 ｜ отец А. Ткачев и П. Щелин.txt",
+      "file": "01 - Вера как фундамент знания и Бог Отец.txt",
       "original_transcript": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\output\\Вера — фундамент знания. Кто такой Бог Отец？ Символ веры — Беседа №1 ｜ отец А. Ткачев и П. Щелин.txt",
       "original_audio": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\creed\\Вера — фундамент знания. Кто такой Бог Отец？ Символ веры — Беседа №1 ｜ отец А. Ткачев и П. Щелин.mp3",
       "sha256": "e76dd09e942db07e9e6e26f598b8e1bb32a52a4e742dadd87fb3f8516ba84c0c",
@@ -18,7 +18,7 @@
     },
     {
       "meeting": 2,
-      "file": "02 - Непостижимый смысл творения. Зачем Бог создал мир？ Символ веры — Беседа №2 ｜ А. Ткачев и П. Щелин.txt",
+      "file": "02 - Смысл творения мира.txt",
       "original_transcript": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\output\\Непостижимый смысл творения. Зачем Бог создал мир？ Символ веры — Беседа №2 ｜ А. Ткачев и П. Щелин.txt",
       "original_audio": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\creed\\Непостижимый смысл творения. Зачем Бог создал мир？ Символ веры — Беседа №2 ｜ А. Ткачев и П. Щелин.mp3",
       "sha256": "ac93e6c0c618821c684218399b27a88eda4c010db2179ac38c32de8d5227785b",
@@ -26,7 +26,7 @@
     },
     {
       "meeting": 3,
-      "file": "03 - Нет человека без Бога. О Господе Иисусе Христе. Символ веры — Беседа №3 ｜ отец А. Ткачев и П. Щелин.txt",
+      "file": "03 - О Господе Иисусе Христе.txt",
       "original_transcript": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\output\\Нет человека без Бога. О Господе Иисусе Христе. Символ веры — Беседа №3 ｜ отец А. Ткачев и П. Щелин.txt",
       "original_audio": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\creed\\Нет человека без Бога. О Господе Иисусе Христе. Символ веры — Беседа №3 ｜ отец А. Ткачев и П. Щелин.mp3",
       "sha256": "862ba3add245629483b87e8257a98e5e6824260fba8537500ea2587bed8dca80",
@@ -34,7 +34,7 @@
     },
     {
       "meeting": 4,
-      "file": "04 - О Сыне Божием. Рожденный, не сотворенный. Символ веры — Беседа №4 ｜ отец А. Ткачев и П. Щелин.txt",
+      "file": "04 - О Сыне Божием, рождённом и несотворённом.txt",
       "original_transcript": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\output\\О Сыне Божием. Рожденный, не сотворенный. Символ веры — Беседа №4 ｜ отец А. Ткачев и П. Щелин.txt",
       "original_audio": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\creed\\О Сыне Божием. Рожденный, не сотворенный. Символ веры — Беседа №4 ｜ отец А. Ткачев и П. Щелин.mp3",
       "sha256": "b8a37bc72e175a1f9f80782081f552abdff58ec42d014eee2ccd47c020be73db",
@@ -42,7 +42,7 @@
     },
     {
       "meeting": 5,
-      "file": "05 - Бог истинный от Бога истинного： почему это важно？ Символ веры — Беседа № 5 ｜ А. Ткачев и П. Щелин.txt",
+      "file": "05 - Бог истинный от Бога истинного.txt",
       "original_transcript": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\output\\Бог истинный от Бога истинного： почему это важно？ Символ веры — Беседа № 5 ｜ А. Ткачев и П. Щелин.txt",
       "original_audio": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\creed\\Бог истинный от Бога истинного： почему это важно？ Символ веры — Беседа № 5 ｜ А. Ткачев и П. Щелин.mp3",
       "sha256": "7b64149b0c19356be7a6a9943532c35ae24296a411e37ee6a04818fc484df02f",
@@ -50,7 +50,7 @@
     },
     {
       "meeting": 6,
-      "file": "06 - Единосущный Отцу： как Бог хранит смысл мира. Символ веры — Беседа №6 ｜ Андрей Ткачев и Павел Щелин.txt",
+      "file": "06 - Единосущие Сына Отцу.txt",
       "original_transcript": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\output\\Единосущный Отцу： как Бог хранит смысл мира. Символ веры — Беседа №6 ｜ Андрей Ткачев и Павел Щелин.txt",
       "original_audio": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\creed\\Единосущный Отцу： как Бог хранит смысл мира. Символ веры — Беседа №6 ｜ Андрей Ткачев и Павел Щелин.mp3",
       "sha256": "b69005365eaa5bba1cbf89a7c4f616739d755711544b0f8a7c698450868886b3",
@@ -58,7 +58,7 @@
     },
     {
       "meeting": 7,
-      "file": "07 - Голод по истине： как не погибнуть в эпоху шума？ Символ веры — Беседа №7 ｜ Андрей Ткачев и П. Щелин.txt",
+      "file": "07 - Голод по истине в эпоху шума.txt",
       "original_transcript": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\output\\Голод по истине： как не погибнуть в эпоху шума？ Символ веры — Беседа №7 ｜ Андрей Ткачев и П. Щелин.txt",
       "original_audio": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\creed\\Голод по истине： как не погибнуть в эпоху шума？ Символ веры — Беседа №7 ｜ Андрей Ткачев и П. Щелин.mp3",
       "sha256": "13d5dc66f981376eb8df81314ecfc733b69c2c8ffcd96236d873a7988cea87dd",
@@ -66,7 +66,7 @@
     },
     {
       "meeting": 8,
-      "file": "08 - Фундаментальная истина. Символ веры — Беседа №8 ｜ Андрей Ткачев и Павел Щелин.txt",
+      "file": "08 - Фундаментальная истина.txt",
       "original_transcript": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\output\\Фундаментальная истина. Символ веры — Беседа №8 ｜ Андрей Ткачев и Павел Щелин.txt",
       "original_audio": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\creed\\Фундаментальная истина. Символ веры — Беседа №8 ｜ Андрей Ткачев и Павел Щелин.mp3",
       "sha256": "58cec1fa2f6e59a2ebcb12ab9d0edc813ba80c2202544ea1acf87c60036920fc",
@@ -74,7 +74,7 @@
     },
     {
       "meeting": 9,
-      "file": "09 - Зачем Бог сошёл с небес？ О смерти и спасении. Символ веры — Беседа №9 ｜ Андрей Ткачев и Павел Щелин.txt",
+      "file": "09 - О смерти и спасении.txt",
       "original_transcript": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\output\\Зачем Бог сошёл с небес？ О смерти и спасении. Символ веры — Беседа №9 ｜ Андрей Ткачев и Павел Щелин.txt",
       "original_audio": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\creed\\Зачем Бог сошёл с небес？ О смерти и спасении. Символ веры — Беседа №9 ｜ Андрей Ткачев и Павел Щелин.mp3",
       "sha256": "c945a596a57a03fbdfea30d7b33dd1b77a1076a61b9e507ad0f9f509f6eb49d5",
@@ -82,7 +82,7 @@
     },
     {
       "meeting": 10,
-      "file": "10 - Сам себя не спасёшь： что значит «Сшедшего с небес»？ Символ веры — Беседа №10 Андрей Ткачёв и П.Щелин.txt",
+      "file": "10 - Сошествие с небес.txt",
       "original_transcript": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\output\\Сам себя не спасёшь： что значит «Сшедшего с небес»？ Символ веры — Беседа №10 Андрей Ткачёв и П.Щелин.txt",
       "original_audio": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\creed\\Сам себя не спасёшь： что значит «Сшедшего с небес»？ Символ веры — Беседа №10 Андрей Ткачёв и П.Щелин.mp3",
       "sha256": "960886a110b320543393ed903a8a4590deab050191600955f43a750db8137bcf",
@@ -90,7 +90,7 @@
     },
     {
       "meeting": 11,
-      "file": "11 - Как Бог стал человеком？ О Богородице и Воплощении. Символ веры — Беседа №11 ｜ А. Ткачёв и П. Щелин.txt",
+      "file": "11 - Богородица и Воплощение.txt",
       "original_transcript": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\output\\Как Бог стал человеком？ О Богородице и Воплощении. Символ веры — Беседа №11 ｜ А. Ткачёв и П. Щелин.txt",
       "original_audio": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\creed\\Как Бог стал человеком？ О Богородице и Воплощении. Символ веры — Беседа №11 ｜ А. Ткачёв и П. Щелин.mp3",
       "sha256": "ba3a8d0eab98796e2062d8da30eb29f7a6fa8366274fc41d3eaa56adedb9d786",
@@ -98,7 +98,7 @@
     },
     {
       "meeting": 12,
-      "file": "12 - Зачем Христос стал человеком？ Символ веры — Беседа №12 ｜ Андрей Ткачёв и Павел Щелин.txt",
+      "file": "12 - Вочеловечение Христа.txt",
       "original_transcript": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\output\\Зачем Христос стал человеком？ Символ веры — Беседа №12 ｜ Андрей Ткачёв и Павел Щелин.txt",
       "original_audio": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\creed\\Зачем Христос стал человеком？ Символ веры — Беседа №12 ｜ Андрей Ткачёв и Павел Щелин.mp3",
       "sha256": "79c79f7b4b75775e638b37a784afc74fed82ad11c7468fa1b7c444dc98e35a91",
@@ -106,7 +106,7 @@
     },
     {
       "meeting": 13,
-      "file": "13 - Как Иисус жил среди людей От Рождества до Голгофы. Символ веры — Беседа №13  А. Ткачев и П. Щелин - Протоиерей Андрей Ткачёв.txt",
+      "file": "13 - Жизнь Христа от Рождества до Голгофы.txt",
       "original_transcript": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\output\\Как Иисус жил среди людей От Рождества до Голгофы. Символ веры — Беседа №13  А. Ткачев и П. Щелин - Протоиерей Андрей Ткачёв.txt",
       "original_audio": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\creed\\Как Иисус жил среди людей От Рождества до Голгофы. Символ веры — Беседа №13  А. Ткачев и П. Щелин - Протоиерей Андрей Ткачёв.mp3",
       "sha256": "3b8a8968ff6af5e7c1b451cce0e40c1aa8752adc3434fe94876e1ace70ecb2df",
@@ -114,7 +114,7 @@
     },
     {
       "meeting": 14,
-      "file": "14 - Павел Щелин и Андрей Ткачёв. Символ веры. Царь возвращается в Иерусалим - Эфиры с Павлом Щелиным.txt",
+      "file": "14 - Возвращение Царя в Иерусалим.txt",
       "original_transcript": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\output\\Павел Щелин и Андрей Ткачёв. Символ веры. Царь возвращается в Иерусалим - Эфиры с Павлом Щелиным.txt",
       "original_audio": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\creed\\Павел Щелин и Андрей Ткачёв. Символ веры. Царь возвращается в Иерусалим - Эфиры с Павлом Щелиным.mp3",
       "sha256": "fccd77fe2f2923e70afa56513b6ffe970adbefb59ff70202ef0a277cd6d8a7ac",
@@ -122,7 +122,7 @@
     },
     {
       "meeting": 15,
-      "file": "15 - Как Крест изменил понимание силы, власти и смерти_ _ Символ веры — Беседа №15 _ А. Ткачев и П. Щелин.txt",
+      "file": "15 - Крест, сила, власть и смерть.txt",
       "original_transcript": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\output\\Как Крест изменил понимание силы, власти и смерти_ _ Символ веры — Беседа №15 _ А. Ткачев и П. Щелин.txt",
       "original_audio": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\creed\\Как Крест изменил понимание силы, власти и смерти_ _ Символ веры — Беседа №15 _ А. Ткачев и П. Щелин.mp3",
       "sha256": "9eb1ca50a921431fdc6f1cca4773ddd61be3710f9d280cf63cd9c7b34b17eec3",
@@ -130,7 +130,7 @@
     },
     {
       "meeting": 16,
-      "file": "16 - Почему Иисус должен был умереть Главное заблуждение о христианстве_ _ Символ веры — Беседа №16 _ А. Ткачев и П. Щелин.txt",
+      "file": "16 - Смысл крестной смерти Христа.txt",
       "original_transcript": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\output\\Почему Иисус должен был умереть Главное заблуждение о христианстве_ _ Символ веры — Беседа №16 _ А. Ткачев и П. Щелин.txt",
       "original_audio": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\creed\\Почему Иисус должен был умереть Главное заблуждение о христианстве_ _ Символ веры — Беседа №16 _ А. Ткачев и П. Щелин.mp3",
       "sha256": "b3ac36b786dd0bca2fbf8206239c1423264ad0a4d0627ca8ddd6d5e739f44b87",
@@ -138,11 +138,51 @@
     },
     {
       "meeting": 17,
-      "file": "17 - Почему человек не может примириться со смертью. Символ веры — беседа 17 ｜ А. Ткачёв  [xGtr3gHgZ-o].txt",
+      "file": "17 - Человек перед лицом смерти.txt",
       "original_transcript": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\output\\Почему человек не может примириться со смертью. Символ веры — беседа 17 ｜ А. Ткачёв  [xGtr3gHgZ-o].txt",
       "original_audio": "C:\\Users\\Alexander\\AI_tools\\speech_recognition\\creed\\Почему человек не может примириться со смертью. Символ веры — беседа 17 ｜ А. Ткачёв  [xGtr3gHgZ-o].mp3",
       "sha256": "bb63d830d7b37d59de2e43c453278ddf3ed54a825b5508ebc060a5122e732631",
       "lines": 939
+    },
+    {
+      "meeting": 18,
+      "file": "18 - Воскресение в третий день по Писаниям.txt",
+      "original_transcript": "C:\\Users\\Alexander\\OneDrive\\AI_tools — копия\\speech_recognition\\output\\Что значит «Воскресшего в третий день по Писаниям»？ ｜ Символ веры — беседа 18 А. Тка [kXoyNkTC5q4].txt",
+      "original_audio": "C:\\Users\\Alexander\\OneDrive\\AI_tools — копия\\speech_recognition\\creed\\Что значит «Воскресшего в третий день по Писаниям»？ ｜ Символ веры — беседа 18 А. Тка [kXoyNkTC5q4].mp3",
+      "sha256": "72c77d9c6b5b558691477a64dcde80acb45224331e5019234aeda27ded3d208b",
+      "lines": 652
+    },
+    {
+      "meeting": 19,
+      "file": "19 - Вознесение Христа и судьба человека.txt",
+      "original_transcript": "C:\\Users\\Alexander\\OneDrive\\AI_tools — копия\\speech_recognition\\output\\Где сейчас Христос？ Что Вознесение говорит о человеке ｜ Андрей Ткачёв и Павел Щели [ugXZZ1WeKJo].txt",
+      "original_audio": "C:\\Users\\Alexander\\OneDrive\\AI_tools — копия\\speech_recognition\\creed\\Где сейчас Христос？ Что Вознесение говорит о человеке ｜ Андрей Ткачёв и Павел Щели [ugXZZ1WeKJo].mp3",
+      "sha256": "1787e0c37e9458a3a184b73f33162e31903eb029ba262a5db3240f61c84878b9",
+      "lines": 833
+    },
+    {
+      "meeting": 20,
+      "file": "20 - Страшный суд как встреча со Христом.txt",
+      "original_transcript": "C:\\Users\\Alexander\\OneDrive\\AI_tools — копия\\speech_recognition\\output\\Живым и мёртвым. Страшный суд как встреча со Христом. Символ веры — беседа 20 ｜ А. Тк [93tsf1f0uU8].txt",
+      "original_audio": "C:\\Users\\Alexander\\OneDrive\\AI_tools — копия\\speech_recognition\\creed\\Живым и мёртвым. Страшный суд как встреча со Христом. Символ веры — беседа 20 ｜ А. Тк [93tsf1f0uU8].mp3",
+      "sha256": "2266281fe787d4a774b8a7ef83020cd489a9941f4c2f637eee83d2853e31e845",
+      "lines": 813
+    },
+    {
+      "meeting": 21,
+      "file": "21 - Дух и движущие силы истории.txt",
+      "original_transcript": "C:\\Users\\Alexander\\OneDrive\\AI_tools — копия\\speech_recognition\\output\\Что меняет ход истории？ Почему идеи недостаточно ｜ Символ веры — беседа 21 ｜ А. Ткачё [MHGHbwhVkcM].txt",
+      "original_audio": "C:\\Users\\Alexander\\OneDrive\\AI_tools — копия\\speech_recognition\\creed\\Что меняет ход истории？ Почему идеи недостаточно ｜ Символ веры — беседа 21 ｜ А. Ткачё [MHGHbwhVkcM].mp3",
+      "sha256": "eb062eedf7dd19b3e5cbb9236f8a79c3a6be6abd62e2e2b3ba24f890ddde067f",
+      "lines": 894
+    },
+    {
+      "meeting": 22,
+      "file": "22 - Дух Святой и единство в многообразии.txt",
+      "original_transcript": "C:\\Users\\Alexander\\OneDrive\\AI_tools — копия\\speech_recognition\\output\\Как Дух Святой соединяет людей, не стирая различий. Символ веры — беседа 22 ｜ о. А Тк [QiZnft5oCX0].txt",
+      "original_audio": "C:\\Users\\Alexander\\OneDrive\\AI_tools — копия\\speech_recognition\\creed\\Как Дух Святой соединяет людей, не стирая различий. Символ веры — беседа 22 ｜ о. А Тк [QiZnft5oCX0].mp3",
+      "sha256": "b10143e8988db4c13babbd85b4048ce832ecd05c0dc703527c5945d0dac50d6c",
+      "lines": 1008
     }
   ],
   "copy_mode": "byte-for-byte copies; originals unchanged",

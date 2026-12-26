@@ -7,7 +7,7 @@
 |---|---|---|
 | Православие как учение о полноте реальности | [orthodoxy](brochures/orthodoxy/) | 103 страницы |
 | Исламские цитаты | [islamic-quotes](brochures/islamic-quotes/) | 90 страниц |
-| Символ веры | [symbol](brochures/symbol/) | 115 страниц |
+| Символ веры | [symbol](brochures/symbol/) | 132 страницы |
 | Мыслит мышление | [smd-methodology](brochures/smd-methodology/) | 78 страниц |
 
 ## Начало работы
@@ -35,7 +35,7 @@ python -m venv .venv
 - `chapters/` и `preamble.tex` — текст и оформление реконструированных книг.
 - `original/`, `recovery/`, `editorial/` — оригиналы, происхождение текста и история правок.
 - `materials/` и `assets/` внутри каждой брошюры — новые материалы и изображения.
-- `brochures/symbol/transcripts/` — 18 транскрибаций с индексом и контрольными суммами.
+- `brochures/symbol/transcripts/` — 23 транскрибации с индексом и контрольными суммами.
 - `scripts/` — сборка, проверки и просмотр вёрстки.
 - `docs/` — порядок работы, текущее состояние и справочные навыки.
 
